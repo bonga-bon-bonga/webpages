@@ -34284,66 +34284,7 @@
     ],
     "sourceTitle": "陽だまり",
     "sourceArtist": "村下孝蔵",
-    "playable": "",
-    "genre": "",
-    "note": ""
-  },
-  {
-    "no": "list#640",
-    "displayTitle": "This Is Halloween",
-    "displayArtist": "ダニー・エルフマン",
-    "songKey": "thisishalloween|ダニーエルフマン",
-    "titleSearchWords": [
-      "でぃすいずはろうぃん",
-      "でぃすいずはろうぃーん",
-      "ディスイズハロウィン",
-      "ディスイズハロウィーン"
-    ],
-    "artistSearchWords": [
-      "だにーえるふまん",
-      "ダニーエルフマン"
-    ],
-    "releaseDecade": "2020年代",
-    "classification": {
-      "genres": [
-        "劇伴音楽"
-      ],
-      "subgenres": [],
-      "sourceCategories": [
-        "映画"
-      ],
-      "vocalTypes": [
-        "合唱"
-      ]
-    },
-    "tags": {
-      "themeTags": [
-        "日常",
-        "冒険"
-      ],
-      "moodTags": [
-        "コミカル",
-        "ミステリアス",
-        "楽しい"
-      ],
-      "motifTags": [
-        "夜",
-        "街"
-      ],
-      "eventTags": [
-        "ハロウィン"
-      ]
-    },
-    "tieUps": [
-      {
-        "series": "ナイトメアー・ビフォア・クリスマス",
-        "workTitle": "ナイトメアー・ビフォア・クリスマス",
-        "role": "劇中歌"
-      }
-    ],
-    "sourceTitle": "This Is Halloween",
-    "sourceArtist": "ダニー・エルフマン",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -34393,7 +34334,7 @@
     "tieUps": [],
     "sourceTitle": "プラットフォーム",
     "sourceArtist": "Uru",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -34439,7 +34380,7 @@
     "tieUps": [],
     "sourceTitle": "かえるの合唱",
     "sourceArtist": "ドイツ民謡",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -34497,7 +34438,7 @@
     ],
     "sourceTitle": "ノンフィクション",
     "sourceArtist": "平井堅",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -34547,7 +34488,7 @@
     "tieUps": [],
     "sourceTitle": "君は薔薇より美しい",
     "sourceArtist": "布施明",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -34597,7 +34538,7 @@
     "tieUps": [],
     "sourceTitle": "冬が終わる前に",
     "sourceArtist": "清水翔太",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -34647,7 +34588,7 @@
     "tieUps": [],
     "sourceTitle": "冬のうた",
     "sourceArtist": "Kiroro",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -34696,7 +34637,7 @@
     "tieUps": [],
     "sourceTitle": "冬がはじまるよ",
     "sourceArtist": "槇原敬之",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -34746,7 +34687,7 @@
     "tieUps": [],
     "sourceTitle": "冬と春",
     "sourceArtist": "back number",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -34799,7 +34740,7 @@
     "tieUps": [],
     "sourceTitle": "冬のプレゼント",
     "sourceArtist": "もさを。",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -34849,7 +34790,7 @@
     "tieUps": [],
     "sourceTitle": "冬のこもりうた",
     "sourceArtist": "原田知世",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -34918,7 +34859,7 @@
     ],
     "sourceTitle": "あなたに出会わなければ～夏雪冬花～",
     "sourceArtist": "Aimer",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -34969,107 +34910,7 @@
     "tieUps": [],
     "sourceTitle": "蝶々結び",
     "sourceArtist": "Aimer",
-    "playable": "",
-    "genre": "",
-    "note": ""
-  },
-  {
-    "no": "list#653",
-    "displayTitle": "人形の夢と目覚め",
-    "displayArtist": "テオドール・エステン",
-    "songKey": "人形の夢と目覚め|テオドールエステン",
-    "titleSearchWords": [
-      "にんぎょうのゆめとめざめ",
-      "ニンギョウノユメトメザメ",
-      "ningyounoyumetomezame"
-    ],
-    "artistSearchWords": [
-      "ておどーるえすてん",
-      "テオドールエステン"
-    ],
-    "releaseDecade": null,
-    "classification": {
-      "genres": [
-        "クラシック"
-      ],
-      "subgenres": [],
-      "sourceCategories": [],
-      "vocalTypes": [
-        "インスト"
-      ]
-    },
-    "tags": {
-      "themeTags": [
-        "夢",
-        "日常"
-      ],
-      "moodTags": [
-        "かわいい",
-        "穏やか"
-      ],
-      "motifTags": [],
-      "eventTags": []
-    },
-    "tieUps": [],
-    "sourceTitle": "人形の夢と目覚め",
-    "sourceArtist": "テオドール・エステン",
-    "playable": "",
-    "genre": "",
-    "note": ""
-  },
-  {
-    "no": "list#654",
-    "displayTitle": "朝ごはんの歌",
-    "displayArtist": "手嶌葵",
-    "songKey": "朝ごはんの歌|手嶌葵",
-    "titleSearchWords": [
-      "あさごはんのうた",
-      "アサゴハンノウタ",
-      "asagohannouta"
-    ],
-    "artistSearchWords": [
-      "てじまあおい",
-      "テジマアオイ"
-    ],
-    "releaseDecade": "2010年代",
-    "classification": {
-      "genres": [
-        "J-POP"
-      ],
-      "subgenres": [],
-      "sourceCategories": [
-        "映画",
-        "アニメ"
-      ],
-      "vocalTypes": [
-        "女性ボーカル"
-      ]
-    },
-    "tags": {
-      "themeTags": [
-        "日常",
-        "家族"
-      ],
-      "moodTags": [
-        "優しい",
-        "穏やか",
-        "ノスタルジック"
-      ],
-      "motifTags": [
-        "朝"
-      ],
-      "eventTags": []
-    },
-    "tieUps": [
-      {
-        "series": "コクリコ坂から",
-        "workTitle": "コクリコ坂から",
-        "role": "挿入歌"
-      }
-    ],
-    "sourceTitle": "朝ごはんの歌",
-    "sourceArtist": "手嶌葵",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -35125,7 +34966,7 @@
     "tieUps": [],
     "sourceTitle": "春よ、来い",
     "sourceArtist": "松任谷由実",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -35191,7 +35032,7 @@
     ],
     "sourceTitle": "AlwayS",
     "sourceArtist": "NiziU",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -35250,7 +35091,7 @@
     "tieUps": [],
     "sourceTitle": "友 ～旅立ちの時～",
     "sourceArtist": "ゆず",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -35301,7 +35142,7 @@
     "tieUps": [],
     "sourceTitle": "赤いスイートピー",
     "sourceArtist": "松田聖子",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -35354,7 +35195,7 @@
     "tieUps": [],
     "sourceTitle": "青い珊瑚礁",
     "sourceArtist": "松田聖子",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -35412,7 +35253,7 @@
     ],
     "sourceTitle": "HAPPY BIRTHDAY",
     "sourceArtist": "back number",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -35469,7 +35310,7 @@
     ],
     "sourceTitle": "帰りたくなったよ",
     "sourceArtist": "いきものがかり",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -35515,7 +35356,7 @@
     "tieUps": [],
     "sourceTitle": "ちょうちょう",
     "sourceArtist": "ドイツ民謡",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -35570,7 +35411,7 @@
     ],
     "sourceTitle": "KICK BACK",
     "sourceArtist": "米津玄師",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -35617,7 +35458,7 @@
     "tieUps": [],
     "sourceTitle": "とてと",
     "sourceArtist": "パペットスンスン",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -35675,7 +35516,7 @@
     ],
     "sourceTitle": "１９９１",
     "sourceArtist": "米津玄師",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -35734,7 +35575,7 @@
     ],
     "sourceTitle": "春風",
     "sourceArtist": "Rihwa",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -35785,7 +35626,7 @@
     "tieUps": [],
     "sourceTitle": "超最強",
     "sourceArtist": "超ときめき♡宣伝部",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -35839,7 +35680,7 @@
     "tieUps": [],
     "sourceTitle": "はちゃめちゃわちゃライフ!",
     "sourceArtist": "FRUITS ZIPPER",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -35897,7 +35738,7 @@
     ],
     "sourceTitle": "エーデルワイス",
     "sourceArtist": "ロジャース&ハマースタイン",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -35956,7 +35797,7 @@
     ],
     "sourceTitle": "プラチナ",
     "sourceArtist": "坂本真綾",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -36005,7 +35846,7 @@
     "tieUps": [],
     "sourceTitle": "たしかなこと",
     "sourceArtist": "小田和正",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -36054,7 +35895,7 @@
     "tieUps": [],
     "sourceTitle": "雨",
     "sourceArtist": "森高千里",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -36100,7 +35941,7 @@
     "tieUps": [],
     "sourceTitle": "雨",
     "sourceArtist": "弘田竜太郎",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -36149,7 +35990,7 @@
     "tieUps": [],
     "sourceTitle": "雨と僕の話",
     "sourceArtist": "back number",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -36200,7 +36041,7 @@
     "tieUps": [],
     "sourceTitle": "ファッションモンスター",
     "sourceArtist": "きゃりーぱみゅぱみゅ",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -36259,7 +36100,7 @@
     ],
     "sourceTitle": "未来",
     "sourceArtist": "コブクロ",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -36310,7 +36151,7 @@
     "tieUps": [],
     "sourceTitle": "ある未来より愛を込めて",
     "sourceArtist": "back number",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -36369,7 +36210,7 @@
     ],
     "sourceTitle": "未来",
     "sourceArtist": "Kalafina",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -36421,7 +36262,7 @@
     "tieUps": [],
     "sourceTitle": "透明人間",
     "sourceArtist": "東京事変",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -36474,7 +36315,7 @@
     "tieUps": [],
     "sourceTitle": "長く短い祭",
     "sourceArtist": "椎名林檎",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -36526,7 +36367,7 @@
     "tieUps": [],
     "sourceTitle": "好きすぎて滅！",
     "sourceArtist": "M!LK",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -36579,7 +36420,7 @@
     "tieUps": [],
     "sourceTitle": "すてきなホリデイ",
     "sourceArtist": "竹内まりや",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -36637,7 +36478,7 @@
     "tieUps": [],
     "sourceTitle": "プラスティック・ラヴ",
     "sourceArtist": "竹内まりや",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -36687,7 +36528,7 @@
     "tieUps": [],
     "sourceTitle": "Love me, Love you",
     "sourceArtist": "Mrs. GREEN APPLE",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -36750,7 +36591,7 @@
     ],
     "sourceTitle": "Forever Love",
     "sourceArtist": "X JAPAN",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -36800,7 +36641,7 @@
     "tieUps": [],
     "sourceTitle": "The Christmas Song",
     "sourceArtist": "Nat King Cole",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -36850,7 +36691,7 @@
     "tieUps": [],
     "sourceTitle": "恋人たちのクリスマス",
     "sourceArtist": "マライア・キャリー",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -36907,7 +36748,7 @@
     "tieUps": [],
     "sourceTitle": "クリスマス・イブ",
     "sourceArtist": "山下達郎",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -36956,7 +36797,7 @@
     "tieUps": [],
     "sourceTitle": "あわてんぼうのサンタクロース",
     "sourceArtist": "小林亜星",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -37009,7 +36850,7 @@
     "tieUps": [],
     "sourceTitle": "サンタが街にやってくる",
     "sourceArtist": "ヘヴン・ギレスピー、フレッド・クーツ",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -37057,7 +36898,7 @@
     "tieUps": [],
     "sourceTitle": "ジングルベル",
     "sourceArtist": "ジェームズ・ロード・ピアポント",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -37110,7 +36951,7 @@
     "tieUps": [],
     "sourceTitle": "きよしこの夜",
     "sourceArtist": "ヨゼフ・モール、フランツ・クサーヴァー・グルーバー",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -37160,7 +37001,7 @@
     "tieUps": [],
     "sourceTitle": "もろびとこぞりて",
     "sourceArtist": "ゲオルク・フリードリヒ・ヘンデル",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -37220,7 +37061,7 @@
     ],
     "sourceTitle": "Winter Bells",
     "sourceArtist": "倉木麻衣",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -37269,7 +37110,7 @@
     "tieUps": [],
     "sourceTitle": "バニラ",
     "sourceArtist": "きゃない",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -37320,57 +37161,7 @@
     "tieUps": [],
     "sourceTitle": "恋をして",
     "sourceArtist": "HY",
-    "playable": "",
-    "genre": "",
-    "note": ""
-  },
-  {
-    "no": "list#697",
-    "displayTitle": "TAKUMI/匠",
-    "displayArtist": "松谷卓",
-    "songKey": "takumi/匠|松谷卓",
-    "titleSearchWords": [
-      "たくみ",
-      "タクミ",
-      "takumi",
-      "TAKUMI/たくみ",
-      "TAKUMI/タクミ",
-      "TAKUMI/takumi"
-    ],
-    "artistSearchWords": [
-      "まつたにすぐる",
-      "マツタニスグル"
-    ],
-    "releaseDecade": "2000年代",
-    "classification": {
-      "genres": [
-        "劇伴音楽"
-      ],
-      "subgenres": [],
-      "sourceCategories": [],
-      "vocalTypes": [
-        "インスト"
-      ]
-    },
-    "tags": {
-      "themeTags": [
-        "日常",
-        "希望"
-      ],
-      "moodTags": [
-        "穏やか",
-        "優しい",
-        "ノスタルジック"
-      ],
-      "motifTags": [
-        "光"
-      ],
-      "eventTags": []
-    },
-    "tieUps": [],
-    "sourceTitle": "TAKUMI/匠",
-    "sourceArtist": "松谷卓",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -37422,7 +37213,7 @@
     "tieUps": [],
     "sourceTitle": "We Wish You a Merry Christmas",
     "sourceArtist": "イギリス民謡",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -37472,7 +37263,7 @@
     "tieUps": [],
     "sourceTitle": "笑ったり転んだり",
     "sourceArtist": "ハンバート ハンバート",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -37529,7 +37320,7 @@
     "tieUps": [],
     "sourceTitle": "愛の言霊 ～Spiritual Message～",
     "sourceArtist": "サザンオールスターズ",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -37579,7 +37370,7 @@
     "tieUps": [],
     "sourceTitle": "TSUNAMI",
     "sourceArtist": "サザンオールスターズ",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -37637,7 +37428,7 @@
     ],
     "sourceTitle": "TOMORROW",
     "sourceArtist": "岡本真夜",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -37689,7 +37480,7 @@
     "tieUps": [],
     "sourceTitle": "365日",
     "sourceArtist": "Mr.Children",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -37747,7 +37538,7 @@
     ],
     "sourceTitle": "前前前世",
     "sourceArtist": "RADWIMPS",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -37796,7 +37587,7 @@
     "tieUps": [],
     "sourceTitle": "賜物",
     "sourceArtist": "RADWIMPS",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -37847,7 +37638,7 @@
     "tieUps": [],
     "sourceTitle": "ノーチラス",
     "sourceArtist": "ヨルシカ",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -37896,7 +37687,7 @@
     "tieUps": [],
     "sourceTitle": "やさしい気持ち",
     "sourceArtist": "CHARA",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -37945,7 +37736,7 @@
     "tieUps": [],
     "sourceTitle": "最後の優しさ",
     "sourceArtist": "JAY'ED",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -37993,7 +37784,7 @@
     "tieUps": [],
     "sourceTitle": "ヒーロー",
     "sourceArtist": "FUNKY MONKEY BABYS",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -38041,7 +37832,7 @@
     "tieUps": [],
     "sourceTitle": "さすらい",
     "sourceArtist": "奥田民生",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -38101,7 +37892,7 @@
     ],
     "sourceTitle": "Have Yourself a Merry Little Christmas",
     "sourceArtist": "ヒュー・マーティン",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -38152,7 +37943,7 @@
     "tieUps": [],
     "sourceTitle": "サクラウサギ",
     "sourceArtist": "川崎鷹也",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -38200,7 +37991,7 @@
     "tieUps": [],
     "sourceTitle": "あたしを彼女にしたいなら",
     "sourceArtist": "コレサワ",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -38253,7 +38044,7 @@
     "tieUps": [],
     "sourceTitle": "ミッドナイト・リフレクション",
     "sourceArtist": "NOMELON NOLEMON",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -38304,7 +38095,7 @@
     "tieUps": [],
     "sourceTitle": "桜が降る夜は",
     "sourceArtist": "あいみょん",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -38352,7 +38143,7 @@
     "tieUps": [],
     "sourceTitle": "手のひらを太陽に",
     "sourceArtist": "いずみたく",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -38411,7 +38202,7 @@
     ],
     "sourceTitle": "らしさ",
     "sourceArtist": "Official髭男dism",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -38460,7 +38251,7 @@
     "tieUps": [],
     "sourceTitle": "Funny Bunny",
     "sourceArtist": "the pillows",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -38518,7 +38309,7 @@
     ],
     "sourceTitle": "Share The World",
     "sourceArtist": "東方神起",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -38569,215 +38360,7 @@
     "tieUps": [],
     "sourceTitle": "蛍の光",
     "sourceArtist": "作曲者不詳",
-    "playable": "",
-    "genre": "",
-    "note": ""
-  },
-  {
-    "no": "list#721",
-    "displayTitle": "Autumn Leaves",
-    "displayArtist": "ジョゼフ・コズマ",
-    "songKey": "autumnleaves|ジョゼフコズマ",
-    "titleSearchWords": [
-      "おーとぅむりーぶす",
-      "オートゥムリーブス",
-      "ootumuriibusu",
-      "かれは",
-      "カレハ",
-      "kareha",
-      "おーたむりーぶす",
-      "オータムリーブス"
-    ],
-    "artistSearchWords": [
-      "じょぜふこずま",
-      "ジョゼフコズマ"
-    ],
-    "releaseDecade": null,
-    "classification": {
-      "genres": [
-        "ジャズ"
-      ],
-      "subgenres": [],
-      "sourceCategories": [],
-      "vocalTypes": [
-        "インスト"
-      ]
-    },
-    "tags": {
-      "themeTags": [
-        "恋愛",
-        "別れ",
-        "記憶"
-      ],
-      "moodTags": [
-        "切ない",
-        "おしゃれ",
-        "ノスタルジック"
-      ],
-      "motifTags": [
-        "秋",
-        "風"
-      ],
-      "eventTags": []
-    },
-    "tieUps": [],
-    "sourceTitle": "Autumn Leaves",
-    "sourceArtist": "ジョゼフ・コズマ",
-    "playable": "",
-    "genre": "",
-    "note": ""
-  },
-  {
-    "no": "list#722",
-    "displayTitle": "Moon River",
-    "displayArtist": "ヘンリー・マンシーニ",
-    "songKey": "moonriver|ヘンリーマンシーニ",
-    "titleSearchWords": [
-      "むーんりばー",
-      "ムーンリバー",
-      "muunribaa"
-    ],
-    "artistSearchWords": [
-      "へんりーまんしーに",
-      "ヘンリーマンシーニ"
-    ],
-    "releaseDecade": "1960年代",
-    "classification": {
-      "genres": [
-        "劇伴音楽"
-      ],
-      "subgenres": [],
-      "sourceCategories": [
-        "映画"
-      ],
-      "vocalTypes": [
-        "インスト"
-      ]
-    },
-    "tags": {
-      "themeTags": [
-        "夢",
-        "旅立ち",
-        "自由"
-      ],
-      "moodTags": [
-        "優しい",
-        "幻想的",
-        "ノスタルジック"
-      ],
-      "motifTags": [
-        "月",
-        "川"
-      ],
-      "eventTags": []
-    },
-    "tieUps": [
-      {
-        "series": "ティファニーで朝食を",
-        "workTitle": "ティファニーで朝食を",
-        "role": "主題歌"
-      }
-    ],
-    "sourceTitle": "Moon River",
-    "sourceArtist": "ヘンリー・マンシーニ",
-    "playable": "",
-    "genre": "",
-    "note": ""
-  },
-  {
-    "no": "list#723",
-    "displayTitle": "Fly Me To The Moon",
-    "displayArtist": "バート・ハワード",
-    "songKey": "flymetothemoon|バートハワード",
-    "titleSearchWords": [
-      "ふらいみーとぅざむーん",
-      "フライミートゥザムーン",
-      "furaimiituzamuun",
-      "ふらいみーとぅーざむーん",
-      "フライミートゥーザムーン"
-    ],
-    "artistSearchWords": [
-      "ばーとはわーど",
-      "バートハワード"
-    ],
-    "releaseDecade": null,
-    "classification": {
-      "genres": [
-        "ジャズ"
-      ],
-      "subgenres": [],
-      "sourceCategories": [],
-      "vocalTypes": [
-        "インスト"
-      ]
-    },
-    "tags": {
-      "themeTags": [
-        "恋愛",
-        "自由"
-      ],
-      "moodTags": [
-        "おしゃれ",
-        "幻想的",
-        "優しい"
-      ],
-      "motifTags": [
-        "月",
-        "空"
-      ],
-      "eventTags": []
-    },
-    "tieUps": [],
-    "sourceTitle": "Fly Me To The Moon",
-    "sourceArtist": "バート・ハワード",
-    "playable": "",
-    "genre": "",
-    "note": ""
-  },
-  {
-    "no": "list#724",
-    "displayTitle": "Misty",
-    "displayArtist": "エロル・ガーナー",
-    "songKey": "misty|エロルガーナー",
-    "titleSearchWords": [
-      "みすてぃ",
-      "ミスティ",
-      "misuti"
-    ],
-    "artistSearchWords": [
-      "えろるがーなー",
-      "エロルガーナー"
-    ],
-    "releaseDecade": "1950年代",
-    "classification": {
-      "genres": [
-        "ジャズ"
-      ],
-      "subgenres": [],
-      "sourceCategories": [],
-      "vocalTypes": [
-        "インスト"
-      ]
-    },
-    "tags": {
-      "themeTags": [
-        "恋愛",
-        "記憶"
-      ],
-      "moodTags": [
-        "おしゃれ",
-        "ミステリアス",
-        "穏やか"
-      ],
-      "motifTags": [
-        "夜"
-      ],
-      "eventTags": []
-    },
-    "tieUps": [],
-    "sourceTitle": "Misty",
-    "sourceArtist": "エロル・ガーナー",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -38834,7 +38417,7 @@
     ],
     "sourceTitle": "ムーンライト伝説",
     "sourceArtist": "DALI",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -38885,7 +38468,7 @@
     "tieUps": [],
     "sourceTitle": "青い車",
     "sourceArtist": "スピッツ",
-    "playable": "",
+    "playable": "〇",
     "genre": "",
     "note": ""
   },
@@ -53090,6 +52673,65 @@
     "note": ""
   },
   {
+    "no": "disney#32",
+    "displayTitle": "This Is Halloween",
+    "displayArtist": "ダニー・エルフマン",
+    "songKey": "thisishalloween|ダニーエルフマン",
+    "titleSearchWords": [
+      "でぃすいずはろうぃん",
+      "でぃすいずはろうぃーん",
+      "ディスイズハロウィン",
+      "ディスイズハロウィーン"
+    ],
+    "artistSearchWords": [
+      "だにーえるふまん",
+      "ダニーエルフマン"
+    ],
+    "releaseDecade": "2020年代",
+    "classification": {
+      "genres": [
+        "劇伴音楽"
+      ],
+      "subgenres": [],
+      "sourceCategories": [
+        "映画"
+      ],
+      "vocalTypes": [
+        "合唱"
+      ]
+    },
+    "tags": {
+      "themeTags": [
+        "日常",
+        "冒険"
+      ],
+      "moodTags": [
+        "コミカル",
+        "ミステリアス",
+        "楽しい"
+      ],
+      "motifTags": [
+        "夜",
+        "街"
+      ],
+      "eventTags": [
+        "ハロウィン"
+      ]
+    },
+    "tieUps": [
+      {
+        "series": "ナイトメアー・ビフォア・クリスマス",
+        "workTitle": "ナイトメアー・ビフォア・クリスマス",
+        "role": "劇中歌"
+      }
+    ],
+    "sourceTitle": "This Is Halloween",
+    "sourceArtist": "ダニー・エルフマン",
+    "playable": "",
+    "genre": "",
+    "note": ""
+  },
+  {
     "no": "ghibli#1",
     "displayTitle": "世界の約束",
     "displayArtist": "倍賞千恵子",
@@ -54869,6 +54511,62 @@
       }
     ],
     "sourceTitle": "さよならの夏",
+    "sourceArtist": "手嶌葵",
+    "playable": "",
+    "genre": "",
+    "note": ""
+  },
+  {
+    "no": "ghibli#33",
+    "displayTitle": "朝ごはんの歌",
+    "displayArtist": "手嶌葵",
+    "songKey": "朝ごはんの歌|手嶌葵",
+    "titleSearchWords": [
+      "あさごはんのうた",
+      "アサゴハンノウタ",
+      "asagohannouta"
+    ],
+    "artistSearchWords": [
+      "てじまあおい",
+      "テジマアオイ"
+    ],
+    "releaseDecade": "2010年代",
+    "classification": {
+      "genres": [
+        "J-POP"
+      ],
+      "subgenres": [],
+      "sourceCategories": [
+        "映画",
+        "アニメ"
+      ],
+      "vocalTypes": [
+        "女性ボーカル"
+      ]
+    },
+    "tags": {
+      "themeTags": [
+        "日常",
+        "家族"
+      ],
+      "moodTags": [
+        "優しい",
+        "穏やか",
+        "ノスタルジック"
+      ],
+      "motifTags": [
+        "朝"
+      ],
+      "eventTags": []
+    },
+    "tieUps": [
+      {
+        "series": "コクリコ坂から",
+        "workTitle": "コクリコ坂から",
+        "role": "挿入歌"
+      }
+    ],
+    "sourceTitle": "朝ごはんの歌",
     "sourceArtist": "手嶌葵",
     "playable": "",
     "genre": "",
