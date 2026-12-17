@@ -65,10 +65,41 @@
     }
 
     .site-brand {
+      display: block;
+      list-style: none;
+      cursor: pointer;
+    }
+
+    .site-brand::-webkit-details-marker { display: none; }
+
+    .site-brand h1 {
       display: flex;
       align-items: center;
       gap: .65rem;
+      margin: 0;
       padding-block: .7rem;
+      font-size: clamp(1.2rem, 1rem + 1vw, 1.65rem);
+      line-height: 1.3;
+    }
+
+    .site-brand h1::after {
+      content: "";
+      flex: none;
+      width: .55rem;
+      height: .55rem;
+      margin-inline: auto .3rem;
+      border-right: 2px solid var(--star);
+      border-bottom: 2px solid var(--star);
+      transform: translateY(-20%) rotate(45deg);
+    }
+
+    .game-info[open] .site-brand h1::after {
+      transform: translateY(20%) rotate(225deg);
+    }
+
+    .brand-title {
+      min-width: 0;
+      overflow-wrap: anywhere;
     }
 
     .mark {
@@ -79,18 +110,9 @@
       image-rendering: pixelated;
     }
 
-    h1 {
-      margin: 0;
-      font-size: clamp(1.2rem, 1rem + 1vw, 1.65rem);
-      line-height: 1.3;
-    }
-
     main { padding-top: clamp(.9rem, 2.5vw, 1.75rem); }
 
     .app-panel {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr);
-      gap: clamp(1rem, 2.5vw, 1.5rem);
       padding: clamp(.75rem, 3vw, 1.5rem);
       border: 1px solid var(--line);
       border-radius: 1.5rem;
@@ -98,12 +120,29 @@
       box-shadow: 0 12px 28px rgb(0 0 0 / .22);
     }
 
-    .description {
-      max-width: 30em;
-      margin: 0;
-      color: var(--muted);
+    .game-guide {
+      display: grid;
+      gap: 1rem;
+      align-items: start;
+      padding-block: 1rem;
+      border-top: 1px solid var(--line);
       line-height: 1.7;
     }
+
+    .game-guide h2 {
+      margin: 0 0 .25rem;
+      font-size: 1.125rem;
+    }
+
+    .game-guide p,
+    .game-guide ul {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .game-guide section + section { margin-top: .85rem; }
+    .game-guide ul { padding-inline-start: 1.4em; }
+    .game-guide li + li { margin-top: .25em; }
 
     .art {
       display: block;
@@ -160,13 +199,11 @@
     }
 
     @media (min-width: 42rem) {
-      .app-panel {
-        grid-template-columns: minmax(0, 1fr) minmax(0, 10rem);
-        align-items: center;
+      .game-guide {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 12rem);
+        gap: 1.5rem;
       }
 
-      .play { grid-area: 2 / 1 / auto / -1; }
-      .art { grid-area: 1 / 2; }
       .project-link { justify-self: end; }
     }
   </style>
@@ -175,23 +212,42 @@
   <a class="skip-link" href="#game-player">ゲームにスキップ</a>
   <header class="site-header">
     <div class="site-shell">
-      <div class="site-brand">
-        <img class="mark" src="./icon-192.png" width="36" height="36" alt="">
-        <h1>ねむぴぴじゃんけん</h1>
-      </div>
+      <details class="game-info">
+        <summary class="site-brand">
+          <h1>
+            <img class="mark" src="./icon-192.png" width="36" height="36" alt="">
+            <span class="brand-title">ねむぴぴじゃんけん</span>
+          </h1>
+        </summary>
+        <div class="game-guide">
+          <div>
+            <section>
+              <h2>概要</h2>
+              <p>夢の世界で、ゆかいな仲間たちとカードじゃんけん。勝負に勝って、新しい対戦相手に会いにいこう。</p>
+            </section>
+            <section>
+              <h2>あそびかた</h2>
+              <ul>
+                <li>手札から1枚選んでじゃんけん。カードは1点・3点・5点で、10ターン終了時に得点が多いほうの勝ちです。</li>
+                <li>勝負で集めたポイントを使ってガチャを引き、同じキャラクターのパネルを集めると、新しい対戦相手が加わります。</li>
+                <li>グー・チョキ・パーの配分や「きりふだ」を変えて、自分のデッキを組めます。</li>
+              </ul>
+            </section>
+          </div>
+          <img class="art" src="./title-art.png" width="304" height="224" alt="月明かりの雲の上で、夜空を眺めるねむぴぴ">
+        </div>
+      </details>
     </div>
   </header>
 
   <main class="site-shell">
     <div class="app-panel">
-      <p class="description">夢の世界で、ゆかいな仲間たちとカードじゃんけん。勝負に勝って、新しい対戦相手に会いにいこう。</p>
       <section class="play" id="game-player" aria-labelledby="game-player-title" tabindex="-1">
         <h2 id="game-player-title">ブラウザで遊ぶ</h2>
         <iframe title="ねむぴぴじゃんけん" src="https://itch.io/embed-upload/21516719?color=333333"
                 width="512" height="404" allowfullscreen></iframe>
         <a class="project-link" href="https://bonga-bon-bonga.itch.io/nemupipi-janken-game">itch.ioで開く</a>
       </section>
-      <img class="art" src="./title-art.png" width="304" height="224" alt="月明かりの雲の上で、夜空を眺めるねむぴぴ">
     </div>
   </main>
 </body>
