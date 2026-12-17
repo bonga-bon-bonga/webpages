@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#171834">
+  <title>ねむぴぴじゃんけん</title>
+  <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="./icon-180.png">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <style>
+    :root {
+      color-scheme: dark;
+      --sky: #171834;
+      --panel: #252653;
+      --ink: #fff4dc;
+      --muted: #d3d2f0;
+      --line: #6265a8;
+      --star: #ffe08b;
+      font-family: "Hiragino Sans", "Yu Gothic UI", "Meiryo", sans-serif;
+      background: var(--sky);
+      color: var(--ink);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background:
+        radial-gradient(ellipse at 84% 11%, #363570 0, transparent 48%),
+        linear-gradient(var(--sky), #24254d);
+      padding: max(1rem, env(safe-area-inset-top))
+        max(1rem, env(safe-area-inset-right)) max(2rem, env(safe-area-inset-bottom))
+        max(1rem, env(safe-area-inset-left));
+    }
+    main { width: min(100%, 56rem); margin: 3rem auto 0; }
+    .intro {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 19rem);
+      gap: clamp(1.5rem, 5vw, 3.75rem);
+      align-items: center;
+      padding: clamp(1.25rem, 5vw, 3.5rem);
+      border: 1px solid var(--line);
+      border-radius: 1.25rem;
+      background: var(--panel);
+    }
+    .mark {
+      display: block;
+      width: 3.25rem;
+      height: 3.25rem;
+      border-radius: .9rem;
+      image-rendering: pixelated;
+      margin-bottom: 1rem;
+    }
+    h1 { margin: 0; font-size: clamp(1.65rem, 4.2vw, 2.75rem); line-height: 1.25; }
+    .description {
+      max-width: 23em;
+      margin: .9rem 0 0;
+      color: var(--muted);
+      line-height: 1.8;
+    }
+    .art {
+      display: block;
+      width: 100%;
+      height: auto;
+      image-rendering: pixelated;
+      border: 1px solid var(--line);
+      border-radius: .6rem;
+    }
+    .play {
+      margin: 1.5rem auto 0;
+      padding: .65rem;
+      border: 1px solid var(--line);
+      border-radius: .8rem;
+      background: var(--panel);
+    }
+    .play iframe { display: block; width: 100%; height: auto; border: 0; aspect-ratio: 512 / 404; }
+    .project-link { display: inline-block; margin: .9rem 0 .25rem .4rem; color: var(--star); }
+    .project-link:focus-visible { outline: 2px solid var(--star); outline-offset: 4px; }
+    @media (max-width: 42rem) {
+      main { margin-top: 1rem; }
+      .intro { grid-template-columns: minmax(0, 1fr); }
+      .art { max-width: 19rem; justify-self: center; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="intro" aria-labelledby="game-title">
+      <div>
+        <img class="mark" src="./icon-192.png" width="52" height="52" alt="">
+        <h1 id="game-title">ねむぴぴじゃんけん</h1>
+        <p class="description">夢の世界で、ゆかいな仲間たちとカードじゃんけん。勝負に勝って、新しい対戦相手に会いにいこう。</p>
+      </div>
+      <img class="art" src="./title-art.png" width="304" height="224" alt="月明かりの雲の上で、夜空を眺めるねむぴぴ">
+    </section>
+
+    <section class="play" aria-label="ゲームプレイヤー">
+      <iframe title="ねむぴぴじゃんけん" src="https://itch.io/embed-upload/21516719?color=333333"
+              width="512" height="404" allowfullscreen>
+        <a href="https://bonga-bon-bonga.itch.io/nemupipi-janken-game">ねむぴぴじゃんけんをitch.ioで開く</a>
+      </iframe>
+      <a class="project-link" href="https://bonga-bon-bonga.itch.io/nemupipi-janken-game">itch.ioで開く</a>
+    </section>
+  </main>
+</body>
+</html>
