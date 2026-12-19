@@ -187,33 +187,62 @@
       font-size: 1.125rem;
     }
 
-    .play iframe {
-      display: block;
-      width: 100%;
-      height: auto;
-      border: 0;
-      border-radius: .5rem;
-      aspect-ratio: 512 / 404;
-    }
-
-    .project-link {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      min-height: 2.75rem;
-      padding: .45rem 1rem;
+    .release-notice {
+      margin: 0;
+      padding: clamp(1.5rem, 6vw, 3.5rem) .75rem;
       border: 1px solid var(--line);
-      border-radius: .85rem;
+      border-radius: .75rem;
+      background: radial-gradient(ellipse at 50% 0, #363570, var(--sky));
       color: var(--star);
-      background: var(--panel);
+      font-size: clamp(1rem, .85rem + 1.25vw, 1.5rem);
       font-weight: 700;
       text-align: center;
     }
 
-    .project-link:hover {
-      border-color: var(--star);
-      background: var(--star);
-      color: var(--sky);
+    .promo-video {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      border: 1px solid var(--line);
+      border-radius: .75rem;
+      background: var(--sky);
+    }
+
+    .game-guide .character-list {
+      display: grid;
+      gap: .75rem;
+      padding-inline-start: 0;
+      list-style: none;
+    }
+
+    .character-list li {
+      display: grid;
+      grid-template-columns: auto minmax(0, 1fr);
+      align-items: center;
+      gap: .75rem;
+    }
+
+    .game-guide .character-list li + li { margin-top: 0; }
+
+    .character-portrait {
+      display: block;
+      width: 96px;
+      height: 96px;
+      image-rendering: pixelated;
+    }
+
+    @media (max-width: 36rem) {
+      .character-portrait { width: 48px; height: 48px; }
+    }
+
+    .game-guide .character-note { margin-top: .5em; }
+
+    .character-teasers {
+      display: flex;
+      align-items: center;
+      gap: .75rem;
+      margin-top: .5rem;
     }
 
     @media (min-width: 42rem) {
@@ -221,8 +250,6 @@
         grid-template-columns: minmax(0, 1fr) minmax(0, 12rem);
         gap: 1.5rem;
       }
-
-      .project-link { justify-self: end; }
     }
   </style>
 </head>
@@ -241,29 +268,64 @@
     <div class="app-panel">
       <section class="play" id="game-player" aria-labelledby="game-player-title" tabindex="-1">
         <h2 id="game-player-title">ブラウザで遊ぶ</h2>
-        <iframe title="ねむぴぴじゃんけん" src="https://itch.io/embed-upload/21516719?color=333333"
-                width="512" height="404" allowfullscreen></iframe>
-        <a class="project-link" href="https://bonga-bon-bonga.itch.io/nemupipi-janken-game">itch.ioで開く</a>
+        <p class="release-notice">近日公開！もうちょっと待っててね</p>
       </section>
     </div>
     <details class="game-info" open>
       <summary class="guide-toggle">
         <span class="guide-open-label">あそびかたを見る</span>
-        <span class="guide-close-label">あそびかたを閉じる</span>
+        <span class="guide-close-label">あそびかたを見る</span>
       </summary>
       <div class="game-guide">
         <div>
           <section>
+            <h2 id="promo-title">ゲーム紹介動画</h2>
+            <video class="promo-video" controls playsinline preload="metadata"
+                   width="1280" height="720" aria-labelledby="promo-title">
+              <source src="./nemupipi-janken-mv-40s.mp4" type="video/mp4">
+              <a href="./nemupipi-janken-mv-40s.mp4">ゲーム紹介動画（MP4）を開く</a>
+            </video>
+          </section>
+          <section>
             <h2>概要</h2>
-            <p>夢の世界で、ゆかいな仲間たちとカードじゃんけん。勝負に勝って、新しい対戦相手に会いにいこう。</p>
+            <p>夢の世界で、ゆかいな仲間たちとカードじゃんけん！</p>
           </section>
           <section>
             <h2>あそびかた</h2>
             <ul>
-              <li>手札から1枚選んでじゃんけん。カードは1点・3点・5点で、10ターン終了時に得点が多いほうの勝ちです。</li>
+              <li>10枚一組のデッキを構築してじゃんけん勝負をしよう！</li>
+              <li>じゃんけんカードは、それぞれ「1点・3点・5点」と点数が付いています。出したカードで勝つと、その点数分の得点が加算され、負けると点数分の得点が減ります。10ターン終了時に得点が多いほうの勝ちです。</li>
+              <li>じゃんけんに勝つと「ガチャポイント」がもらえます。</li>
               <li>勝負で集めたポイントを使ってガチャを引き、同じキャラクターのパネルを集めると、新しい対戦相手が加わります。</li>
-              <li>グー・チョキ・パーの配分や「きりふだ」を変えて、自分のデッキを組めます。</li>
+              <li>「きりふだ」を使うと、勝負を有利に進めることができます。どこで使うかはあなた次第！</li>
             </ul>
+          </section>
+          <section>
+            <h2>ゆかいでかわいいキャラクターたち</h2>
+            <ul class="character-list" role="list">
+              <li>
+                <img class="character-portrait" src="./characters/mikazuki.png" width="48" height="48" alt="" loading="lazy">
+                <span><strong>みかづきちゃん</strong> — 料理が好きで、細い足場でもバランスを取るのが得意。片思い中の太陽さんを思いながら、まんまるの満月を目指してがんばってるむーん！</span>
+              </li>
+              <li>
+                <img class="character-portrait" src="./characters/kashiwamocchi.png" width="48" height="48" alt="" loading="lazy">
+                <span><strong>かしわもっちー</strong> — 柏の葉をまとった、のんびり気ままな柏餅。勝負ものんびり自分のペースで。どの手が出てくるかは、札をめくってのお楽しみ。</span>
+              </li>
+              <li>
+                <img class="character-portrait" src="./characters/koikoiko.png" width="48" height="48" alt="" loading="lazy">
+                <span><strong>こいこいこさん</strong> — 100メートルを３秒で駆け抜ける、大食い系YouTuber。ごはんのお誘いは得意だけど、恋と髪型となると、なかなか決められないみたい。</span>
+              </li>
+              <li>
+                <img class="character-portrait" src="./characters/teruo.png" width="48" height="48" alt="" loading="lazy">
+                <span><strong>てるお</strong> — 天気を読むのが得意な、てるてるぼうずの漁師。バンドではドラム担当。ゆでたまごを１日５個食べて、今日の予報も「快晴、ときどきおれの圧勝！」</span>
+              </li>
+            </ul>
+            <p class="character-note">ほかにも、夢の世界でいろんな仲間が待ってるよ。ゲームで会いにいこう！</p>
+            <div class="character-teasers">
+              <img class="character-portrait" src="./characters/suikazamurai.png" width="48" height="48" alt="すいかざむらい" loading="lazy">
+              <img class="character-portrait" src="./characters/imoo.png" width="48" height="48" alt="いもお" loading="lazy">
+              <img class="character-portrait" src="./characters/zaurusu-silhouette.png" width="48" height="48" alt="なぞのキャラクターのシルエット" loading="lazy">
+            </div>
           </section>
         </div>
         <img class="art" src="./title-art.png" width="304" height="224" alt="月明かりの雲の上で、夜空を眺めるねむぴぴ">
