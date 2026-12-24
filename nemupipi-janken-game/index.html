@@ -174,6 +174,8 @@
     }
 
     .play {
+      container-type: inline-size;
+      grid-template-columns: minmax(0, 1fr);
       display: grid;
       gap: .75rem;
       padding: clamp(.5rem, 2vw, 1rem);
@@ -187,16 +189,20 @@
       font-size: 1.125rem;
     }
 
-    .release-notice {
-      margin: 0;
-      padding: clamp(1.5rem, 6vw, 3.5rem) .75rem;
-      border: 1px solid var(--line);
-      border-radius: .75rem;
-      background: radial-gradient(ellipse at 50% 0, #363570, var(--sky));
+    .play iframe {
+      display: block;
+      justify-self: center;
+      width: min(100%, 512px);
+      /* ゲーム画面の縦横比は4:3。下部のitch.io操作バーは固定で20px。 */
+      height: min(404px, calc(75cqi + 20px));
+      border: 0;
+    }
+
+    .project-link {
+      justify-self: center;
+      padding: .625rem .75rem;
       color: var(--star);
-      font-size: clamp(1rem, .85rem + 1.25vw, 1.5rem);
-      font-weight: 700;
-      text-align: center;
+      text-underline-offset: .2em;
     }
 
     .promo-video {
@@ -274,7 +280,12 @@
     <div class="app-panel">
       <section class="play" id="game-player" aria-labelledby="game-player-title" tabindex="-1">
         <h2 id="game-player-title">ブラウザで遊ぶ</h2>
-        <p class="release-notice">近日公開！もうちょっと待っててね</p>
+        <iframe title="ねむぴぴじゃんけんゲーム" src="https://itch.io/embed-upload/21857666?color=333333"
+                width="512" height="404" allowfullscreen>
+          <a href="https://bonga-bon-bonga.itch.io/nemupipi-janken-game">ねむぴぴじゃんけんゲームをitch.ioで遊ぶ</a>
+        </iframe>
+        <a class="project-link" href="https://bonga-bon-bonga.itch.io/nemupipi-janken-game"
+           target="_blank" rel="noopener noreferrer">itch.ioで遊ぶ（別タブ）</a>
       </section>
     </div>
     <details class="game-info" open>
@@ -309,6 +320,7 @@
           <section>
             <h2>ゆかいでかわいいキャラクターたち</h2>
             <p>登場するキャラクターたちは、みんな個性豊か！それぞれ一癖あるデッキで勝負を挑んでくるよ</p>
+            <br>
             <ul class="character-list" role="list">
               <li>
                 <img class="character-portrait" src="./characters/mikazuki.png" width="48" height="48" alt="" loading="lazy">
